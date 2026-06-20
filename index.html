@@ -1,0 +1,397 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no"/>
+  <title>Aab-e-Chiltan | Custom Branded Premium Water</title>
+  
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;800;900&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="fixed-cosmic-bg"></div>
+  <div class="ambient-glow glow-1"></div>
+  <div class="ambient-glow glow-2"></div>
+
+  <div class="cursor-dot" id="cursorDot"></div>
+  <div class="cursor-outline" id="cursorOutline"></div>
+
+  <header>
+    <nav class="container">
+      <a class="nav-brand" href="#home">
+        <img src="logo.png" alt="Aab-e-Chiltan Logo" class="clean-logo">
+      </a>
+      
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#partnerships">Partners</a></li>
+        <li><a href="#weather">Climate</a></li>
+        <li><a href="#tools">Analyzer</a></li>
+        <li><a href="#insights">Articles</a></li>
+        <li class="mobile-only"><a href="#contact" class="btn-primary w-100 mt-2">GET A QUOTE</a></li>
+      </ul>
+
+      <div class="nav-action">
+        <a href="#contact" class="btn-primary desktop-only">GET A QUOTE</a>
+        <button class="menu-btn" id="menuBtn"><i class="fas fa-bars"></i></button>
+      </div>
+    </nav>
+  </header>
+
+  <section class="hero reveal" id="home">
+    <div class="container hero-grid">
+      <div class="hero-content">
+        <div class="sub-heading">
+          <i class="fas fa-tint"></i> REFRESHING THE FUTURE OF YOUR BRAND
+        </div>
+        <h1 class="massive-text">
+          YOUR BRAND. <br>
+          <div class="inline-header-group">
+            <div class="avatar-pill">
+              <img src="client1.jpg" alt="User">
+              <img src="client2.jpg" alt="User">
+              <span class="avatar-count">5K+</span>
+            </div>
+            OUR PURE WATER.
+          </div>
+        </h1>
+        <p class="hero-desc">Aab-e-Chiltan specializes in premium custom-labeled bottled water for restaurants, marquees, cafes, and corporate events across Quetta. Elevate your brand with every sip.</p>
+      </div>
+      <div class="hero-visual">
+        <div class="hero-image-wrapper">
+          <img src="client2.jpg" alt="Aab-e-Chiltan Water Bottle" class="hero-img floating">
+          <div class="rotating-badge">
+            <svg viewBox="0 0 100 100" width="120" height="120">
+              <path id="circlePath" d="M 50, 50 m -40, 0 a 40,40 0 1,1 80,0 a 40,40 0 1,1 -80,0" fill="transparent" />
+              <text>
+                <textPath href="#circlePath" startOffset="0%" textLength="240">
+                  PREMIUM QUALITY • AAB-E-CHILTAN •
+                </textPath>
+              </text>
+            </svg>
+            <i class="fas fa-arrow-up badge-arrow"></i>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="partnership-showcase reveal" id="partnerships">
+    <div class="container">
+      <div class="section-header text-center">
+        <h2>Exclusive Partnerships</h2>
+        <p>Aab-e-Chiltan proudly graces the tables of Balochistan's most prestigious venues.</p>
+      </div>
+      
+      <div class="partnership-card glass-panel">
+        <div class="partner-img-col">
+          <img src="client1.jpg" alt="Aab-e-Chiltan at Sultanat Marquee" class="venue-img">
+        </div>
+        <div class="partner-text-col">
+          <span class="badge-ice">Featured Venue</span>
+          <h3>The Sultanat Marquee Experience</h3>
+          <p>Our core mission is putting your brand front and center. Our commitment to pristine filtration and elegant custom presentation makes Aab-e-Chiltan the trusted private-label choice for high-end events, corporate gatherings, and premier hospitality venues.</p>
+          <ul class="partner-perks mt-2">
+            <li><i class="fas fa-check-circle"></i> Custom Geometric Overlay Design</li>
+            <li><i class="fas fa-check-circle"></i> Pure Alpine Glacier Taste</li>
+            <li><i class="fas fa-check-circle"></i> High-Volume Event Delivery</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="weather-index reveal" id="weather">
+    <div class="container">
+      <div class="section-header text-center">
+        <h2>NATIONAL HYDRATION DASHBOARD</h2>
+        <p>Live meteorological monitoring across major cities calculating your required daily water intake.</p>
+      </div>
+      
+      <div class="multi-city-grid" id="cityWeatherGrid">
+        <div class="text-center w-100 loader-box">
+           <i class="fas fa-spinner fa-spin fa-2x" style="color: var(--ice-blue-accent);"></i>
+           <p class="mt-2">Connecting to Meteorological Satellites...</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="services reveal" id="services">
+    <div class="container">
+      <div class="section-header text-center">
+        <h2>How we serve you</h2>
+      </div>
+      <div class="grid-3">
+        <div class="card glass-panel interactive-card">
+          <i class="fas fa-tags card-icon"></i>
+          <h3>Custom Labeling</h3>
+          <p>We design and print high-quality custom labels for your cafe, restaurant, or brand. Turn every bottle into a mobile advertisement.</p>
+        </div>
+        <div class="card glass-panel interactive-card">
+          <i class="fas fa-building card-icon"></i>
+          <h3>Corporate Bulk Supply</h3>
+          <p>Keep your team hydrated and productive. We supply bulk dispensers and standard branded bottles for offices and retail spaces.</p>
+        </div>
+        <div class="card glass-panel interactive-card">
+          <i class="fas fa-glass-cheers card-icon"></i>
+          <h3>Event Catering</h3>
+          <p>Hosting a large gathering or wedding? We provide reliable, high-volume water supply tailored for your specific event needs.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="tools reveal" id="tools">
+    <div class="container text-center">
+      <div class="section-header text-center">
+        <h2>Water Quality Analyzer</h2>
+        <p style="max-width: 600px; margin: 0 auto;">Input the pH level of your current tap or bottled water to instantly see how it impacts your health and hydration.</p>
+      </div>
+      
+      <div class="ph-widget glass-panel interactive-card mx-auto">
+        <div class="input-row">
+          <input type="number" id="phInput" placeholder="Enter pH (e.g., 7.2)" step="0.1" min="0" max="14">
+          <button onclick="checkPH()" class="btn-primary">Analyze</button>
+        </div>
+        <div id="phResult" class="ph-result-box mt-2">
+          Awaiting input...
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="team reveal" id="team">
+    <div class="container">
+      <div class="section-header text-center">
+        <h2>Our Leadership Team</h2>
+      </div>
+      <div class="grid-3">
+        <div class="team-card glow-shadow glass-panel">
+          <img src="rafiullah.jpg" alt="Rafiullah">
+          <div class="team-info">
+            <h3>Rafiullah</h3>
+            <span class="role">Director of Sales</span>
+            <p>Leads our business development and client acquisition strategies.</p>
+          </div>
+        </div>
+        <div class="team-card glow-shadow glass-panel">
+          <img src="shahzaib.jpg" alt="Shahzaib Khan">
+          <div class="team-info">
+            <h3>Shahzaib Khan</h3>
+            <span class="role">Finance Manager</span>
+            <p>Oversees budget forecasting, pricing models, and corporate accounts.</p>
+          </div>
+        </div>
+        <div class="team-card glow-shadow glass-panel">
+          <img src="mudasir.jpg" alt="Mirza Mudasir Jamil">
+          <div class="team-info">
+            <h3>Mirza Mudasir Jamil</h3>
+            <span class="role">Creative Director</span>
+            <p>Directs visual brand identity, graphic design, and manages social media campaigns.</p>
+          </div>
+        </div>
+        <div class="team-card glow-shadow glass-panel">
+          <img src="nisar.jpg" alt="Nisar Ahmed">
+          <div class="team-info">
+            <h3>Nisar Ahmed</h3>
+            <span class="role">Brand Strategist</span>
+            <p>Manages digital presence, brand partnerships, and strategic growth.</p>
+          </div>
+        </div>
+        <div class="team-card glow-shadow glass-panel">
+          <img src="matiullah.jpg" alt="Matiullah">
+          <div class="team-info">
+            <h3>Matiullah</h3>
+            <span class="role">Logistics Manager</span>
+            <p>Optimizes our supply chain and manages the daily delivery fleet routing.</p>
+          </div>
+        </div>
+        <div class="team-card glow-shadow glass-panel">
+          <img src="fareed.jpg" alt="Fareed Baloch">
+          <div class="team-info">
+            <h3>Fareed Baloch</h3>
+            <span class="role">Production Manager</span>
+            <p>Supervises factory operations, quality control, and the bottling lines.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="insights reveal" id="insights">
+    <div class="container">
+      <div class="section-header text-center">
+        <h2>INDUSTRY READING & RESEARCH</h2>
+      </div>
+      <div class="grid-3">
+        
+        <article class="blog-card glass-panel interactive-card">
+          <div class="blog-img" style="background-image: url('https://images.unsplash.com/photo-1548839140-29a749e1bc4e?auto=format&fit=crop&w=600&q=80');"></div>
+          <div class="blog-accent-bar"><i class="fas fa-microscope"></i></div>
+          <div class="blog-content">
+            <span class="date"><i class="far fa-calendar-alt"></i> CDC.GOV</span>
+            <h3>The Science Behind Reverse Osmosis & Pure Water</h3>
+            <a href="https://www.cdc.gov/healthywater/drinking/home-water-treatment/water-filters/step3.html" target="_blank" class="read-more">READ ARTICLE <i class="fas fa-external-link-alt"></i></a>
+          </div>
+        </article>
+
+        <article class="blog-card glass-panel interactive-card">
+          <div class="blog-img" style="background-image: url('https://images.unsplash.com/photo-1497215728101-856f4ea42174?auto=format&fit=crop&w=600&q=80');"></div>
+          <div class="blog-accent-bar"><i class="fas fa-briefcase"></i></div>
+          <div class="blog-content">
+            <span class="date"><i class="far fa-calendar-alt"></i> NCBI.NLM.NIH.GOV</span>
+            <h3>Hydration and Workplace Productivity: A Study</h3>
+            <a href="https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2908954/" target="_blank" class="read-more">READ ARTICLE <i class="fas fa-external-link-alt"></i></a>
+          </div>
+        </article>
+
+        <article class="blog-card glass-panel interactive-card">
+          <div class="blog-img" style="background-image: url('https://images.unsplash.com/photo-1557426272-fc759fdf7a8d?auto=format&fit=crop&w=600&q=80');"></div>
+          <div class="blog-accent-bar"><i class="fas fa-bullhorn"></i></div>
+          <div class="blog-content">
+            <span class="date"><i class="far fa-calendar-alt"></i> PROMOTIONSNOW</span>
+            <h3>Effective Custom Branding Strategies with Bottled Water</h3>
+            <a href="https://promotionsnow.com/blog/benefits-of-custom-bottled-water/" target="_blank" class="read-more">READ ARTICLE <i class="fas fa-external-link-alt"></i></a>
+          </div>
+        </article>
+
+        <article class="blog-card glass-panel interactive-card">
+          <div class="blog-img" style="background-image: url('https://images.unsplash.com/photo-1600880292203-757bb62b4baf?auto=format&fit=crop&w=600&q=80');"></div>
+          <div class="blog-accent-bar"><i class="fas fa-building"></i></div>
+          <div class="blog-content">
+            <span class="date"><i class="far fa-calendar-alt"></i> FORBES.COM</span>
+            <h3>B2B Corporate Supply: Scaling Your Office Amenities</h3>
+            <a href="https://www.forbes.com/sites/forbesbusinesscouncil/2021/04/05/why-employee-hydration-is-a-crucial-part-of-workplace-wellness/" target="_blank" class="read-more">READ ARTICLE <i class="fas fa-external-link-alt"></i></a>
+          </div>
+        </article>
+
+        <article class="blog-card glass-panel interactive-card">
+          <div class="blog-img" style="background-image: url('https://images.unsplash.com/photo-1526628953301-3e589a6a8b74?auto=format&fit=crop&w=600&q=80');"></div>
+          <div class="blog-accent-bar"><i class="fas fa-heartbeat"></i></div>
+          <div class="blog-content">
+            <span class="date"><i class="far fa-calendar-alt"></i> HEALTHLINE.COM</span>
+            <h3>Why pH Balance Matters for Your Daily Health</h3>
+            <a href="https://www.healthline.com/health/ph-of-drinking-water" target="_blank" class="read-more">READ ARTICLE <i class="fas fa-external-link-alt"></i></a>
+          </div>
+        </article>
+
+        <article class="blog-card glass-panel interactive-card">
+          <div class="blog-img" style="background-image: url('https://images.unsplash.com/photo-1511632765486-a01980e01a18?auto=format&fit=crop&w=600&q=80');"></div>
+          <div class="blog-accent-bar"><i class="fas fa-leaf"></i></div>
+          <div class="blog-content">
+            <span class="date"><i class="far fa-calendar-alt"></i> NATGEO.COM</span>
+            <h3>The Environmental Impact of Eco-Friendly Bottling</h3>
+            <a href="https://www.nationalgeographic.com/environment/article/plastic-bottles" target="_blank" class="read-more">READ ARTICLE <i class="fas fa-external-link-alt"></i></a>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <div class="scrolling-ticker-wrapper">
+    <div class="scrolling-ticker">
+      <div class="ticker-content">
+        <span><i class="fas fa-tint"></i> PURE ALPINE WATER</span>
+        <span><i class="fas fa-bolt"></i> B2B CORPORATE SUPPLY</span>
+        <span><i class="fas fa-tags"></i> CUSTOM LABELING</span>
+        <span><i class="fas fa-truck"></i> FAST QUETTA DELIVERY</span>
+        <span><i class="fas fa-leaf"></i> ECO-FRIENDLY FILTRATION</span>
+        <span><i class="fas fa-tint"></i> PURE ALPINE WATER</span>
+        <span><i class="fas fa-bolt"></i> B2B CORPORATE SUPPLY</span>
+        <span><i class="fas fa-tags"></i> CUSTOM LABELING</span>
+        <span><i class="fas fa-truck"></i> FAST QUETTA DELIVERY</span>
+        <span><i class="fas fa-leaf"></i> ECO-FRIENDLY FILTRATION</span>
+      </div>
+    </div>
+  </div>
+
+  <a href="#contact" class="giant-footer-heading">GET IN TOUCH</a>
+  
+  <footer class="main-footer" id="contact">
+    <div class="container footer-grid-integrated">
+      
+      <div class="footer-col brand-col">
+        <a href="#home">
+          <img src="logo.png" alt="Aab-e-Chiltan Logo" class="clean-logo footer-logo">
+        </a>
+        <p class="mt-2">At Aab-e-Chiltan, we put your brand front and center with pure, premium hydration solutions.</p>
+        <div class="social-links mt-2">
+          <a href="https://web.facebook.com/profile.php?id=61591036761557" target="_blank"><i class="fab fa-facebook-f"></i></a>
+          <a href="#"><i class="fab fa-linkedin-in"></i></a>
+          <a href="https://www.instagram.com/aabechiltanwater" target="_blank"><i class="fab fa-instagram"></i></a>
+        </div>
+      </div>
+
+      <div class="footer-col links-col">
+        <h4>Quick Links</h4>
+        <ul>
+          <li><a href="#home">Home</a></li>
+          <li><a href="#partnerships">Custom Brands</a></li>
+          <li><a href="#team">Our Team</a></li>
+          <li><a href="#contact">Contact Us</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col contact-col">
+        <h4>Contact Us</h4>
+        <div class="contact-item">
+          <i class="fab fa-whatsapp contact-accent-icon"></i>
+          <span>WhatsApp:<br>+92 321 8073621</span>
+        </div>
+        <div class="contact-item">
+          <i class="fas fa-phone-alt contact-accent-icon"></i>
+          <span>Call:<br>+92 321 8073621</span>
+        </div>
+        <div class="contact-item">
+          <i class="fas fa-envelope contact-accent-icon"></i>
+          <span>aabechiltan@gmail.com</span>
+        </div>
+      </div>
+
+      <div class="footer-col form-col">
+        <h4>Start Your Order</h4>
+        <form id="footerContactForm" class="contact-form">
+          <div class="form-row">
+            <input type="text" id="fcName" placeholder="Full Name*" required>
+            <input type="text" id="fcCompany" placeholder="Business/Venue Name">
+          </div>
+          <div class="form-row">
+            <input type="tel" id="fcPhone" placeholder="WhatsApp Number*" required>
+            <select id="fcService" required class="custom-select">
+              <option value="" disabled selected>Select Service Type*</option>
+              <option value="Custom Private Labeling">Custom Labeling (Marquee/Cafe)</option>
+              <option value="Corporate Bulk Supply">Corporate Bulk Supply</option>
+              <option value="Event Catering Supply">Event Catering Supply</option>
+              <option value="Standard Home Delivery">Standard Home Delivery</option>
+            </select>
+          </div>
+          <div class="form-row">
+            <select id="fcBottleSize" required class="custom-select">
+              <option value="" disabled selected>Select Bottle Size*</option>
+              <option value="500ml Standard">500ml Standard/Branded</option>
+              <option value="1.5L Family Size">1.5L Family Size</option>
+              <option value="19L Dispenser">19L Dispenser Bottle</option>
+              <option value="Mixed/Not Sure">Mixed Sizes / Need Advice</option>
+            </select>
+            <input type="number" id="fcQuantity" placeholder="Est. Quantity">
+          </div>
+          <textarea id="fcMessage" placeholder="Any specific requirements, delivery dates, or design questions?" rows="3"></textarea>
+          <button type="submit" class="btn-primary w-100">SEND VIA WHATSAPP <i class="fab fa-whatsapp ml-1"></i></button>
+        </form>
+      </div>
+
+    </div>
+    
+    <div class="footer-bottom container">
+      <p>&copy; Copyright 2026 – Aab-e-Chiltan. All Right Reserved</p>
+      <a href="#home" class="scroll-top amazing-shimmer-btn"><i class="fas fa-chevron-up"></i></a>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
