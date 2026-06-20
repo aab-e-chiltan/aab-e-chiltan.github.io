@@ -1,9 +1,7 @@
-// --- 1. Custom Mouse Cursor (Enabled on Touch for Mobile as requested) ---
+// --- 1. Custom Mouse Cursor ---
 const dot = document.getElementById('cursorDot');
 const outline = document.getElementById('cursorOutline');
 
-// Only activate if screen is wider than mobile and supports hover (not touch)
-// To ensure it doesn't break mobile scroll, we fall back to native on small screens
 if (dot && outline && window.matchMedia("(min-width: 768px)").matches) {
     const moveCursor = (posX, posY) => {
         dot.style.left = `${posX}px`;
@@ -14,13 +12,15 @@ if (dot && outline && window.matchMedia("(min-width: 768px)").matches) {
         }, { duration: 150, fill: "forwards" });
     };
 
-    // Desktop Mouse Move
     window.addEventListener('mousemove', (e) => moveCursor(e.clientX, e.clientY));
     
-    // Mobile Touch Move (Tracks Finger)
     window.addEventListener('touchmove', (e) => {
         moveCursor(e.touches[0].clientX, e.touches[0].clientY);
-    });
+    }, { passive: true });
+    
+    window.addEventListener('touchstart', (e) => {
+        moveCursor(e.touches[0].clientX, e.touches[0].clientY);
+    }, { passive: true });
 
     const interactiveElements = document.querySelectorAll('a, button, input, textarea, select, .interactive-card, .team-card, .amazing-shimmer-btn, .giant-footer-heading');
     interactiveElements.forEach((element) => {
@@ -46,7 +46,6 @@ if (menuBtn && navLinks) {
         }
     });
 
-    // Close menu when a link is clicked
     document.querySelectorAll('.nav-links a').forEach(link => {
         link.addEventListener('click', () => {
             navLinks.classList.remove('active');
@@ -182,8 +181,8 @@ if(footerContactForm) {
     footerContactForm.addEventListener('submit', (e) => {
         e.preventDefault(); 
         
-        const name = document.getElementById('fcName').value;
-        const company = document.getElementById('fcCompany').value || "N/A";
+        const firstName = document.getElementById('fcFirstName').value;
+        const lastName = document.getElementById('fcLastName').value;
         const phone = document.getElementById('fcPhone').value;
         const service = document.getElementById('fcService').value;
         const bottleSize = document.getElementById('fcBottleSize').value;
@@ -192,7 +191,7 @@ if(footerContactForm) {
         
         const phoneNumber = "923218073621"; 
 
-        const message = `*Aab-e-Chiltan Direct Request*%0A%0A*Name:* ${name}%0A*Company:* ${company}%0A*Contact:* ${phone}%0A%0A*--- Order Details ---*%0A*Service:* ${service}%0A*Bottle Size:* ${bottleSize}%0A*Est. Quantity:* ${quantity}%0A%0A*Additional Details:* ${messageInput ? messageInput : 'None'}%0A%0AHello, I would like to request a quote based on the details above.`;
+        const message = `*Aab-e-Chiltan Direct Request*%0A%0A*Name:* ${firstName} ${lastName}%0A*Contact:* ${phone}%0A%0A*--- Order Details ---*%0A*Service:* ${service}%0A*Bottle Size:* ${bottleSize}%0A*Est. Quantity:* ${quantity}%0A%0A*Additional Details:* ${messageInput ? messageInput : 'None'}%0A%0AHello, I would like to request a quote based on the details above.`;
 
         const whatsappURL = `https://wa.me/${phoneNumber}?text=${message}`;
         window.open(whatsappURL, '_blank'); 
